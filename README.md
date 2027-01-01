@@ -1,86 +1,72 @@
-# sanjanaapp.
+# Hi, I'm Sanjana 👋
+
+**Software Developer | Python & Full-Stack Enthusiast**
+
+I build practical applications across web development, machine learning, and intelligent automation. My projects focus on solving real-world problems and turning ideas into working software.
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · sanjanapp</sub></p>
-<h1>sanjanapp</h1>
-<h2>Product-minded developer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+[![GitHub followers](https://img.shields.io/github/followers/sanjanaapp?style=for-the-badge&logo=github)](https://github.com/sanjanaapp)
+[![GitHub stars](https://img.shields.io/badge/portfolio-26%20repositories-blueviolet?style=for-the-badge&logo=github)](https://github.com/sanjanaapp?tab=repositories)
 
-<p><a href="https://github.com/sanjanapp">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/86406318?v=4" width="180" alt="sanjanapp GitHub avatar" />
-</td>
-</tr>
-</table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+## About me
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>0 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>0 contributions · 0 active days</p></td>
-</tr>
-</table>
+- 💻 Interested in **AI, machine learning, web development, and system design**
+- 🚀 I enjoy building end-to-end projects from an idea to a usable application
+- 🌱 Always learning new tools, frameworks, and engineering practices
+- 🎯 My goal is to create technology that is useful, accessible, and reliable
 
-<h2>Proof at a glance</h2>
+## Featured projects
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Federated Learning for Privacy-Preserving Medical Diagnosis](https://github.com/sanjanaapp/FederatedLearningForPrivacyPreservingMedicalDiagnosis) | Explores collaborative medical diagnosis while preserving privacy across distributed data | Python |
+| [Mental Health Classifier](https://github.com/sanjanaapp/mental-health-classifier) | An ML application for classifying mental-health-related text with a web interface | Python, HTML |
+| [AI Skincare](https://github.com/sanjanaapp/ai-skincare-) | AI-focused skincare application that uses machine learning to support personalized recommendations | Python |
+| [Smart Event Planning with Resource Coordination](https://github.com/sanjanaapp/smarteventplanningwihtresourcecoordination) | A smart event-planning project focused on coordinating resources efficiently | Python |
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sanjanapp"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sanjanapp&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86406318%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=sanjanapp&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86406318%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="sanjanapp GitHub proof metrics" />
-</picture></a>
-</p>
+## Tech stack
 
-<h2>Selected work</h2>
-<p>Public projects are still being indexed. Pin a few repositories to turn this section into a concise proof portfolio.</p>
+**Languages**
 
-<h2>Technical toolkit</h2>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sanjanapp&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86406318%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=sanjanapp&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86406318%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="sanjanapp technology stack" />
-</picture>
-</p>
+**Tools & Platforms**
 
-<table width="100%">
-<tr>
-<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
-</tr>
-</table>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-<h2>Consistency signal</h2>
+## GitHub activity
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sanjanapp&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86406318%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sanjanapp&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86406318%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="sanjanapp contribution activity" />
-</picture>
-</p>
+<div align="center">
 
-<hr />
+[![Sanjana's GitHub stats](https://github-readme-stats.vercel.app/api?username=sanjanaapp&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/sanjanaapp)
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/sanjanapp">GitHub</a></td>
-</tr>
-</table>
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanjanaapp&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/sanjanaapp)
 
-<p align="center"><sub>sanjanapp · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sanjanapp">GitSkins</a></sub></p>
+[![GitHub Streak](https://streak-stats.demolab.com?user=sanjanaapp&theme=tokyonight&hide_border=true)](https://github.com/sanjanaapp)
+
+</div>
+
+## More projects
+
+- [Student App](https://github.com/sanjanaapp/student_app)
+- [Final App](https://github.com/sanjanaapp/finalapp)
+- [Smart Traffic Monitoring Simulation](https://github.com/sanjanaapp/smart-traffic-monitoring-simulation)
+- [Food Ordering System](https://github.com/sanjanaapp/Food-Ordering-System)
+- [UCEOU Website Clone](https://github.com/sanjanaapp/uceou-website-clone)
+- [Browse all repositories](https://github.com/sanjanaapp?tab=repositories)
+
+## Let's connect
+
+I'm open to collaboration, learning opportunities, and interesting software projects.
+
+[![GitHub](https://img.shields.io/badge/GitHub-sanjanaapp-181717?style=for-the-badge&logo=github)](https://github.com/sanjanaapp)
